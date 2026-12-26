@@ -2,9 +2,9 @@
 Name: Shettima Abba
 Assignment number: 3.5
 GitHub repository URL: https://github.com/shetimaabba/module03_assignment3.5
-Live preview URL: [paste your 3.5 live preview URL here]
+Live preview URL: https://shettimaabba.github.io/module03_assignment3.5/
 Compulsory platform: X
-Direct social post URL: [paste your 3.5 X post link here]
+Direct social post URL: https://x.com/dev_fadawu/status/2136854425272725638
 
 ## What I built
 I made the site mobile-first and responsive. I introduced CSS custom properties
